@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mirundi Arafat | Portfolio</title>
+
+  <!-- Bootstrap & Font Awesome -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    /* Smooth fade effect for carousel */
+    .carousel-fade .carousel-item {
+      opacity: 0;
+      transition: opacity 2s ease-in-out;
+    }
+    .carousel-fade .carousel-item.active {
+      opacity: 1;
+    }
+
+    /* Hover effects for insight cards */
+    #insights .card {
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    #insights .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" style="background-color: #2e7d32;">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">Mirundi Arafat</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Me</a></li>
+          <li class="nav-item"><a class="nav-link" href="education.html">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">My Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- ===== End Navbar ===== -->
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1 class="typing-text" data-text="Hi, I'm Mirundi Arafat"></h1>
+      <p class="typing-text" data-text="A passionate and Professional Software Developer"></p>
+      <p class="typing-text tagline" data-text="Turning ideas into digital solutions."></p>
+
+      <div class="buttons">
+        <a href="projects.html" class="btn-view">View My Work</a>
+        <a href="contact.html" class="btn-contact">Contact Me</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="images/arafat.jpg" alt="Mirundi Arafat" />
+    </div>
+  </section>
+
+  <!-- ===== About Me Short Section ===== -->
+  <section id="about" class="py-5 text-center bg-light">
+    <div class="container">
+      <h2 class="fw-bold text-success mb-4">About Me</h2>
+      <p class="lead mb-4">I'm Mirundi Arafat, a passionate software developer specializing in web, mobile, and system development. I create user-centered digital solutions that solve real-world problems through clean design and modern technology.</p>
+      <a href="about.html" class="btn btn-success px-4">Explore More</a>
+    </div>
+  </section>
+
+ <!-- ===== Why Hire Me Section ===== -->
+<section id="why-hire" class="py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold text-success mb-5">Why Hire Me?</h2>
+    <div class="row g-4">
+
+      <!-- Innovative Solutions -->
+      <div class="col-md-4">
+        <div class="card shadow-sm h-100 p-3">
+          <i class="fa-solid fa-lightbulb fa-3x text-success mb-3"></i>
+          <h5 class="fw-bold">Innovative Solutions</h5>
+          <p>I bring creativity and strategic thinking to every project, ensuring your idea stands out in the digital world.</p>
+        </div>
+      </div>
+
+      <!-- Clean & Scalable Code -->
+      <div class="col-md-4">
+        <div class="card shadow-sm h-100 p-3">
+          <i class="fa-solid fa-code fa-3x text-success mb-3"></i>
+          <h5 class="fw-bold">Clean & Scalable Code</h5>
+          <p>I write maintainable and efficient code using modern frameworks like Flutter, Laravel, and Firebase.</p>
+        </div>
+      </div>
+
+      <!-- Professionalism -->
+      <div class="col-md-4">
+        <div class="card shadow-sm h-100 p-3">
+          <i class="fa-solid fa-handshake fa-3x text-success mb-3"></i>
+          <h5 class="fw-bold">Professionalism</h5>
+          <p>I value reliability, timely delivery, and long-term relationships with clients and collaborators.</p>
+        </div>
+      </div>
+
+      <!-- Integrity -->
+      <div class="col-md-4">
+        <div class="card shadow-sm h-100 p-3">
+          <i class="fa-solid fa-shield-halved fa-3x text-success mb-3"></i>
+          <h5 class="fw-bold">Integrity</h5>
+          <p>I uphold honesty and strong moral principles in all my work and interactions.</p>
+        </div>
+      </div>
+
+      <!-- Accountability -->
+      <div class="col-md-4">
+        <div class="card shadow-sm h-100 p-3">
+          <i class="fa-solid fa-clipboard-check fa-3x text-success mb-3"></i>
+          <h5 class="fw-bold">Accountability</h5>
+          <p>I take full responsibility for my actions and deliverables, ensuring trust and reliability.</p>
+        </div>
+      </div>
+
+      <!-- God-Fearing -->
+      <div class="col-md-4">
+        <div class="card shadow-sm h-100 p-3">
+          <i class="fa-solid fa-praying-hands fa-3x text-success mb-3"></i>
+          <h5 class="fw-bold">God-Fearing</h5>
+          <p>My faith guides my ethics, decision-making, and dedication to serving clients responsibly.</p>
+        </div>
+      </div>
+
+      <!-- Confidentiality -->
+      <div class="col-md-4">
+        <div class="card shadow-sm h-100 p-3">
+          <i class="fa-solid fa-user-secret fa-3x text-success mb-3"></i>
+          <h5 class="fw-bold">Confidentiality</h5>
+          <p>I protect client information and sensitive data with utmost care and discretion.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- ===== Testimonials Section ===== -->
+  <section id="testimonials" class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="fw-bold text-success mb-5">Testimonials & Referees</h2>
+
+      <div id="testimonialCarousel" class="carousel carousel-fade slide" data-bs-ride="carousel" data-bs-interval="3500">
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <div class="d-flex flex-column align-items-center">
+              <img src="images/ref1.jpg" class="rounded-circle mb-3" width="100" height="100" alt="Referee 1">
+              <h5 class="fw-bold">Dr Kasule Abdul</h5>
+              <p class="text-muted">Senior Lecturer Makerere University Business School</p>
+              <p class="w-75 mx-auto fst-italic">"Arafat is an exceptional developer who combines creativity with technical expertise. Highly recommended!"</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="d-flex flex-column align-items-center">
+              <img src="images/ref3.jpg" class="rounded-circle mb-3" width="100" height="100" alt="Referee 2">
+              <h5 class="fw-bold">Dr Twaha Kasule</h5>
+              <p class="text-muted">Director IUIU Kampala Campus</p>
+              <p class="w-75 mx-auto fst-italic">"His attention to detail and problem-solving skills make him a valuable personel."</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="d-flex flex-column align-items-center">
+              <img src="images/ref.jpg" class="rounded-circle mb-3" width="100" height="100" alt="Referee 3">
+              <h5 class="fw-bold">Mr Sekalema Hamza</h5>
+              <p class="text-muted">Software Engineer and Senior lecturer at IUIU Kampala Campus</p>
+              <p class="w-75 mx-auto fst-italic">"Reliable, innovative, and passionate about technology — Arafat delivers beyond expectations."</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="d-flex flex-column align-items-center">
+              <img src="images/ref.jpg" class="rounded-circle mb-3" width="100" height="100" alt="Referee 3">
+              <h5 class="fw-bold">Mr Senkaaba Hamid</h5>
+              <p class="text-muted">Headteacher Greenlight Islamic SS-Nansana</p>
+              <p class="w-75 mx-auto fst-italic">"Arafat is not only a talented developer but also a person of great integrity, kindness, and professionalism — truly a pleasure to work with.”</p>
+            </div>
+          </div>
+
+        <div class="carousel-item">
+            <div class="d-flex flex-column align-items-center">
+              <img src="images/ref2.jpg" class="rounded-circle mb-3" width="100" height="100" alt="Referee 3">
+              <h5 class="fw-bold">Mr Moshin Gyagenda</h5>
+              <p class="text-muted">Senior Software Engineer</p>
+              <p class="w-75 mx-auto fst-italic">"Arafat demonstrates exceptional technical skills and consistently approaches every project with professionalism"</p>
+            </div>
+          </div>
+          
+          <div class="carousel-item">
+            <div class="d-flex flex-column align-items-center">
+              <img src="images/ref.jpg" class="rounded-circle mb-3" width="100" height="100" alt="Referee 3">
+              <h5 class="fw-bold">Mr Katende Abdul</h5>
+              <p class="text-muted">Director Littlepines Junior School-Matugga</p>
+              <p class="w-75 mx-auto fst-italic">“Arafat delivered our school website with great professionalism, attention to detail, and creativity. He is courteous, reliable, and communicates clearly throughout the project.”</p>
+            </div>
+          </div>
+
+           <div class="carousel-item">
+            <div class="d-flex flex-column align-items-center">
+              <img src="images/ref.jpg" class="rounded-circle mb-3" width="100" height="100" alt="Referee 3">
+              <h5 class="fw-bold">Mr Sekalala Muhammad</h5>
+              <p class="text-muted">Executive Cordinator-Alhidayya Foundation.</p>
+              <p class="w-75 mx-auto fst-italic">“Arafats God-fearing character shines through in every project he undertakes.</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="d-flex flex-column align-items-center">
+              <img src="images/ref4.jpg" class="rounded-circle mb-3" width="100" height="100" alt="Referee 3">
+              <h5 class="fw-bold">Mr Balunywa Ali</h5>
+              <p class="text-muted">Lecturer Makerere University Business School</p>
+              <p class="w-75 mx-auto fst-italic">“Arafat is a disciplined, God-fearing personel whose integrity and dedication to excellence make him stand out in every project he undertakes.”</p>
+            </div>
+          </div>
+
+
+          
+
+          <!-- Add more testimonial items up to 10 -->
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Insight Cards Section ===== -->
+  <section id="insights" class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold text-success mb-5">Explore My Portfolio</h2>
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <i class="fa-solid fa-user text-success fa-2x mb-3"></i>
+              <h5>About Me</h5>
+              <p>Learn about my journey, experience, and vision as a developer.</p>
+              <a href="about.html" class="btn btn-outline-success btn-sm">View</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <i class="fa-solid fa-graduation-cap text-success fa-2x mb-3"></i>
+              <h5>Education</h5>
+              <p>See my academic background and professional certifications.</p>
+              <a href="education.html" class="btn btn-outline-success btn-sm">View</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <i class="fa-solid fa-briefcase text-success fa-2x mb-3"></i>
+              <h5>Projects</h5>
+              <p>Explore real-world projects that showcase my technical expertise.</p>
+              <a href="projects.html" class="btn btn-outline-success btn-sm">View</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <i class="fa-solid fa-tools text-success fa-2x mb-3"></i>
+              <h5>Services</h5>
+              <p>Check out the professional services I offer for clients and companies.</p>
+              <a href="services.html" class="btn btn-outline-success btn-sm">View</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h5>About Me</h5>
+          <p>I'm Mirundi Arafat, a software developer passionate about building innovative systems, websites, and mobile apps that make an impact.</p>
+        </div>
+
+        <div class="col-md-4">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4">
+          <h5>Follow Me</h5>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © 2025 Mirundi Arafat. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <a id="whatsappBtn" class="floating-whatsapp" href="https://wa.me/256765202624" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+<button id="scrollArrow" class="floating-arrow"><i id="arrowIcon" class="fa-solid fa-arrow-down"></i></button>
+
+
+
+
+  <!-- External JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
